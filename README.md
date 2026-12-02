@@ -2,7 +2,9 @@
 
 A simple SwiftUI currency converter for iPhone and iPad, running iOS 26 or later.
 
-[Join the TestFlight beta](https://testflight.apple.com/join/qepuraVw) · [Report an issue](https://github.com/DimaMishchenko/currency/issues)
+<a href="https://apps.apple.com/app/id6816213577"><img src="Website/assets/app-store-badge.svg" alt="Download on the App Store" width="144"></a>
+
+[Website](https://currency.dimasike.com/) · [Report an issue](https://github.com/DimaMishchenko/currency/issues)
 
 [![Tests](https://github.com/DimaMishchenko/currency/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/DimaMishchenko/currency/actions/workflows/tests.yml)
 
