@@ -55,6 +55,9 @@ with tempfile.TemporaryDirectory(prefix='currency-launch-') as directory:
             command = ['python3', str(source / 'scripts/build.py'), '--output', str(output), '--base-url', base]
             if production:
                 command.append('--production')
+            output.mkdir(parents=True, exist_ok=True)
+            for name in ['waitlist.js', 'waitlist.css']:
+                (output / name).write_text('retired signup asset')
             subprocess.run(command, check=True)
             for name in ['scripts', 'tests', 'locales', 'README.md', 'launch.json', 'waitlist-worker', 'waitlist.js', 'waitlist.css']:
                 assert not (output / name).exists(), name

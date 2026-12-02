@@ -21,6 +21,7 @@ if out==root or root.is_relative_to(out):parser.error('Output cannot replace the
 if out.is_relative_to(root) and not out.is_relative_to(root/'.local'):parser.error('Outputs inside Website must stay in .local/.')
 if args.production and (out/'review').exists():parser.error('Choose a fresh production output directory; this output contains browser review frames.')
 out.mkdir(parents=True,exist_ok=True)
+for name in ['waitlist.js','waitlist.css']:(out/name).unlink(missing_ok=True)
 def render_policy(name):
     documentation=root.parent/'Documentation'
     source=documentation/name
