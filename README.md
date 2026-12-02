@@ -1,6 +1,6 @@
 # Currency
 
-A simple SwiftUI currency converter for iPhone and iPad, running iOS 26 or later.
+A SwiftUI widget-focused currency converter for iPhone and iPad.
 
 <a href="https://apps.apple.com/app/id6816213577"><img src="Website/assets/app-store-badge.svg" alt="Download on the App Store" width="144"></a>
 
