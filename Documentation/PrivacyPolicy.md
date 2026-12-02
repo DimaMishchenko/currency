@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Effective 27 October 2026.
+Effective 2 December 2026.
 
 Dmytro Mishchenko, an individual, operates Currency. The app has no accounts, advertising or analytics. We do not sell personal data or track you across apps.
 
@@ -14,7 +14,7 @@ Dmytro Mishchenko, an individual, operates Currency. The app has no accounts, ad
 
 **Website analytics.** The website uses Cloudflare Web Analytics to measure visits, page views, referring websites, country, browser/device type and page loading performance. It does not use analytics cookies or track visitors across websites. Cloudflare processes the analytics under its [privacy policy](https://www.cloudflare.com/privacypolicy/). Website analytics are separate from the Currency app, which contains no analytics.
 
-**Website launch notifications.** Submitting the launch notification form on the Currency website is voluntary and gives consent to one launch email. We save your email address, signup time, language and consent version in a private Cloudflare D1 database. Cloudflare processes the signup request, including technical network data such as your IP address, under its [privacy policy](https://www.cloudflare.com/privacypolicy/). We send one launch email manually; we do not send a confirmation email. You may withdraw consent or request deletion at any time using the support email below. We delete the launch list within 30 days after sending the notification. If the launch is cancelled, we delete your signup no later than six months after you signed up. This website signup is separate from the app and does not change how the app handles your data.
+**Website launch notifications.** The launch notification signup form is now closed. If you previously signed up, your voluntary submission gave consent to one launch email. For existing signups, we keep your email address, signup time, language and consent version in a private Cloudflare D1 database. Cloudflare processed the signup request, including technical network data such as your IP address, under its [privacy policy](https://www.cloudflare.com/privacypolicy/). We send one launch email manually; we do not send a confirmation email. You may withdraw consent or request deletion at any time using the support email below. We delete the launch list within 30 days after sending the notification. If the launch is cancelled, we delete your signup no later than six months after you signed up. This website signup is separate from the app and does not change how the app handles your data.
 
 **Support and links.** External websites apply their own policies. Support email, including your address, message and any attachments you choose to send, is stored in Gmail and used to answer your request. We retain it only as needed for that purpose or legal obligations. Google processes mail under its [privacy policy](https://policies.google.com/privacy), including outside your country, with [transfer protections](https://policies.google.com/privacy/frameworks); provider backups may outlast mailbox deletion. Support relies on our legitimate interest in answering requests; optional location relies on your permission, which you may withdraw.
 
