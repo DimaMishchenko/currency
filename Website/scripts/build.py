@@ -107,7 +107,7 @@ for item,kind,p in pages:
         additions+='<script type="application/ld+json">'+structured+'</script>'
         s=s.replace('</head>',additions+'</head>')
     if args.production and urlsplit(base).hostname == 'currency.dimasike.com':
-        s=s.replace('</body>', '<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon=\'{"token":"1cf62b2ecce54a9b823d2ba2fb72686b"}\'></script>'+'</body>')
+        s=s.replace('</body>', '<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon=\'{"token":"bc665772ff5747a7920e6922d43e903e"}\'></script>'+'</body>')
     target.write_text(s)
 if args.production:
     locations=[route(item,kind,'/').lstrip('/') if kind in ['','support'] else kind+'/' for item,kind,_ in pages]

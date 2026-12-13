@@ -1,6 +1,7 @@
 from html.parser import HTMLParser
 from pathlib import Path
 import json
+import re
 import shutil
 import subprocess
 import tempfile
@@ -19,7 +20,7 @@ class Page(HTMLParser):
         if tag == 'a' and 'app-store-link' in attributes.get('class', '').split():
             self.store_links.append(attributes)
         if tag == 'script' and 'src' in attributes:
-            self.scripts.append(attributes['src'])
+            self.scripts.append(attributes)
         if tag == 'img' and 'app-store-badge.svg' in attributes.get('src', ''):
             self.badges.append(attributes)
 
@@ -85,6 +86,12 @@ with tempfile.TemporaryDirectory(prefix='currency-launch-') as directory:
                 assert 'challenges.cloudflare.com' not in page
                 assert 'currency-signup.dimasike.com' not in page
                 assert '<form' not in page
-                assert (beacon in Page(page).scripts) == (production and base == 'https://currency.dimasike.com/')
+                beacons = [s for s in Page(page).scripts if s['src'] == beacon]
+                if production and base == 'https://currency.dimasike.com/':
+                    assert len(beacons) == 1, path
+                    config = json.loads(beacons[0]['data-cf-beacon'])
+                    assert re.fullmatch(r'[0-9a-f]{32}', config['token']), path
+                else:
+                    assert not beacons, path
 
 print('PASS: direct App Store links and official badges in 14 locales, launch metadata, no signup integration, private source exclusion and production-only analytics at root/project paths')
